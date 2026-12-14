@@ -1,0 +1,14 @@
+{
+  "description": "Example of a clear, well-specified talent market research request.",
+  "request": {
+    "original_request": "Research Senior Backend Engineer roles in London, UK (hybrid, GBP, last 30 days) and compare with Manchester, UK.",
+    "role": "Senior Backend Engineer",
+    "location": "London, UK",
+    "comparison_location": "Manchester, UK",
+    "seniority": "senior",
+    "work_mode": "hybrid",
+    "currency": "GBP",
+    "date_range": "30d"
+  },
+  "expected_phase2_behavior": "Proceed directly to search planning and Adzuna job retrieval without asking clarification questions."
+}

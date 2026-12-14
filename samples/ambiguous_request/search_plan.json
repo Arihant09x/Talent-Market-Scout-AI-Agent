@@ -1,0 +1,23 @@
+{
+  "currency": "INR",
+  "location": "Bengaluru, India",
+  "seniority": "mid",
+  "work_mode": "unspecified",
+  "date_range": "30d",
+  "assumptions": [
+    "Adzuna free-tier optimization: fetches up to 50 postings per page.",
+    "Salaries represent advertised ranges, not guaranteed offers."
+  ],
+  "target_role": "Python Backend Developer",
+  "search_breadth": "standard",
+  "skill_keywords": [],
+  "employment_type": "full_time",
+  "planned_results": 50,
+  "search_keywords": [
+    "Python Backend Developer"
+  ],
+  "comparison_location": null,
+  "alternative_job_titles": [
+    "Python Backend Developer"
+  ]
+}

@@ -1,0 +1,574 @@
+{
+  "top_employers": [
+    {
+      "titles": {
+        "Senior Python Developer - Backend, AI/ML & RAG": 1,
+        "Senior Python Developer \u2013 Backend, AI/ML & RAG": 1
+      },
+      "employer": "Oracle",
+      "posting_count": 2
+    },
+    {
+      "titles": {
+        "Backend Software Engineer": 1,
+        "Full-Stack Network Engineer": 1
+      },
+      "employer": "Weekday AI",
+      "posting_count": 2
+    },
+    {
+      "titles": {
+        "Software Engineer": 1,
+        "Software Engineer - Python, RAG, LLM, AI/Gen AI, Snowflake": 1
+      },
+      "employer": "Cisco",
+      "posting_count": 2
+    },
+    {
+      "titles": {
+        "Manager - AI Engineer": 1,
+        "Manager - Forward Deployed Engineer / AI Engineer": 1
+      },
+      "employer": "BSR & Co",
+      "posting_count": 2
+    },
+    {
+      "titles": {
+        "Python Backend/API Developer": 1
+      },
+      "employer": "Capco",
+      "posting_count": 1
+    },
+    {
+      "titles": {
+        "Backend API Developer": 1
+      },
+      "employer": "VY SYSTEMS PRIVATE LIMITED",
+      "posting_count": 1
+    },
+    {
+      "titles": {
+        "Backend Developer III (Python / Go)": 1
+      },
+      "employer": "HyrHub",
+      "posting_count": 1
+    },
+    {
+      "titles": {
+        "Full Stack Developer(React, Python & AWS)": 1
+      },
+      "employer": "Miratech",
+      "posting_count": 1
+    },
+    {
+      "titles": {
+        "Senior Software Engineer": 1
+      },
+      "employer": "Sandvine",
+      "posting_count": 1
+    },
+    {
+      "titles": {
+        "Software Engineer (Python, Mongo DB, Fast API and React.js)": 1
+      },
+      "employer": "Cyncly",
+      "posting_count": 1
+    },
+    {
+      "titles": {
+        "Senior Consultant / Engineering Manager (CXAS, Python, AI Agent Building)": 1
+      },
+      "employer": "Arminus",
+      "posting_count": 1
+    },
+    {
+      "titles": {
+        "Full Stack Engineer": 1
+      },
+      "employer": "Trupeer AI",
+      "posting_count": 1
+    },
+    {
+      "titles": {
+        "PYHTON ELK SQL LITE 1 YEAR C2H 26 NOV": 1
+      },
+      "employer": "BR Raysoft Global Private Limited",
+      "posting_count": 1
+    },
+    {
+      "titles": {
+        "Python Developer": 1
+      },
+      "employer": "Infosys Limited",
+      "posting_count": 1
+    },
+    {
+      "titles": {
+        "Software Engineer": 1
+      },
+      "employer": "TrueBlue",
+      "posting_count": 1
+    }
+  ],
+  "hiring_outlook": {
+    "justification": "Moderate market activity (40 postings, 15.0% salary disclosure), requiring targeted sourcing and competitive bands.",
+    "classification": "Competitive"
+  },
+  "recommendations": [
+    "Candidates should complement core Python and REST API proficiency with Gen AI and RAG architecture skills to match high-value employer requirements.",
+    "Job seekers targeting mid-level positions should benchmark compensation negotiations against the median of INR 1,250,000 and P75 of INR 1,500,000.",
+    "Engineering teams should standardize cloud proficiencies across AWS and Azure alongside containerization tools like Docker to remain competitive."
+  ],
+  "report_metadata": {
+    "role": "Python Backend Developer",
+    "location": "Bengaluru, India",
+    "thread_id": "cd2fc8a9-dbb0-41a0-97f1-eb90849d5e7e",
+    "research_id": "86e276c1-1d47-41bb-924c-d49f0748326f",
+    "limited_sample": false
+  },
+  "in_demand_skills": [
+    {
+      "count": 20,
+      "skill": "Python",
+      "percentage": 50.0,
+      "matched_variants": [
+        "Python"
+      ]
+    },
+    {
+      "count": 5,
+      "skill": "REST APIs",
+      "percentage": 12.5,
+      "matched_variants": [
+        "REST API",
+        "REST APIs",
+        "RESTful"
+      ]
+    },
+    {
+      "count": 2,
+      "skill": "React",
+      "percentage": 5.0,
+      "matched_variants": [
+        "React",
+        "React.js"
+      ]
+    },
+    {
+      "count": 2,
+      "skill": "AWS",
+      "percentage": 5.0,
+      "matched_variants": [
+        "AWS"
+      ]
+    },
+    {
+      "count": 2,
+      "skill": "JavaScript",
+      "percentage": 5.0,
+      "matched_variants": [
+        "js"
+      ]
+    },
+    {
+      "count": 2,
+      "skill": "Django",
+      "percentage": 5.0,
+      "matched_variants": [
+        "Django"
+      ]
+    },
+    {
+      "count": 2,
+      "skill": "Azure",
+      "percentage": 5.0,
+      "matched_variants": [
+        "Azure",
+        "Microsoft Azure"
+      ]
+    },
+    {
+      "count": 1,
+      "skill": "Docker",
+      "percentage": 2.5,
+      "matched_variants": [
+        "Docker"
+      ]
+    },
+    {
+      "count": 1,
+      "skill": "Kubernetes",
+      "percentage": 2.5,
+      "matched_variants": [
+        "Kubernetes"
+      ]
+    },
+    {
+      "count": 1,
+      "skill": "Go",
+      "percentage": 2.5,
+      "matched_variants": [
+        "Go",
+        "Golang"
+      ]
+    },
+    {
+      "count": 1,
+      "skill": "Node.js",
+      "percentage": 2.5,
+      "matched_variants": [
+        "Node.js"
+      ]
+    },
+    {
+      "count": 1,
+      "skill": "FastAPI",
+      "percentage": 2.5,
+      "matched_variants": [
+        "FastAPI"
+      ]
+    },
+    {
+      "count": 1,
+      "skill": "SQL",
+      "percentage": 2.5,
+      "matched_variants": [
+        "SQL"
+      ]
+    },
+    {
+      "count": 1,
+      "skill": "Kafka",
+      "percentage": 2.5,
+      "matched_variants": [
+        "Kafka"
+      ]
+    }
+  ],
+  "executive_summary": "The Bengaluru labour market for Python Backend Developers exhibits a competitive hiring outlook across 40 tracked vacancies, with compensation centering around a median annual salary of INR 1,250,000 and significant integration of modern AI workflows.",
+  "job_posting_demand": {
+    "date_trend": {
+      "2026-11-13": 2,
+      "2026-11-14": 1,
+      "2026-11-17": 1,
+      "2026-11-18": 3,
+      "2026-11-22": 3,
+      "2026-11-26": 1,
+      "2026-11-27": 1,
+      "2026-11-28": 1,
+      "2026-11-29": 1,
+      "2026-12-01": 4,
+      "2026-12-02": 3,
+      "2026-12-03": 1,
+      "2026-12-04": 4,
+      "2026-12-05": 2,
+      "2026-12-06": 1,
+      "2026-12-08": 2,
+      "2026-12-09": 4,
+      "2026-12-10": 1,
+      "2026-12-11": 2,
+      "2026-12-12": 2
+    },
+    "total_postings": 40,
+    "title_distribution": {
+      "Software Engineer": 2,
+      "Full Stack Engineer": 1,
+      "Backend API Developer": 1,
+      "Senior Software Engineer": 1,
+      "Backend Software Engineer": 1,
+      "Python Backend/API Developer": 1,
+      "Backend Developer III (Python / Go)": 1,
+      "PYHTON ELK SQL LITE 1 YEAR C2H 26 NOV": 1,
+      "Lead Software Engineer - Data Platform": 2,
+      "Full Stack Developer(React, Python & AWS)": 1,
+      "Senior Python Developer - Backend, AI/ML & RAG": 1,
+      "Senior Python Developer \u2013 Backend, AI/ML & RAG": 1,
+      "Software Engineer - Python, RAG, LLM, AI/Gen AI, Snowflake": 1,
+      "Software Engineer (Python, Mongo DB, Fast API and React.js)": 1,
+      "Senior Consultant / Engineering Manager (CXAS, Python, AI Agent Building)": 1
+    },
+    "location_distribution": {
+      "Bangalore, Karnataka": 35,
+      "J P Nagar, Bangalore": 1,
+      "Yeswanthpura, Bangalore": 1,
+      "Kenchanahalli, Bangalore": 2,
+      "Richmond Town, Bangalore": 1
+    },
+    "seniority_distribution": {
+      "mid": 1,
+      "lead": 10,
+      "junior": 3,
+      "senior": 9,
+      "staff+": 2,
+      "unspecified": 15
+    },
+    "work_mode_distribution": {
+      "hybrid": 7,
+      "onsite": 1,
+      "unspecified": 32
+    }
+  },
+  "evidence_references": [
+    {
+      "method": "Direct job posting retrieval (adzuna)",
+      "finding": "Active posting for Python Backend/API Developer at Capco",
+      "employer": "Capco",
+      "location": "Bangalore, Karnataka",
+      "source_url": "https://www.adzuna.in/details/5984617328?utm_medium=api&utm_source=117094a1",
+      "evidence_id": "EV-001",
+      "limitations": "Reflects advertised online postings only.",
+      "sample_size": 40,
+      "confidence_level": "high",
+      "source_job_title": "Python Backend/API Developer",
+      "supporting_values": {
+        "salary": null,
+        "seniority": "unspecified",
+        "work_mode": "unspecified"
+      }
+    },
+    {
+      "method": "Direct job posting retrieval (adzuna)",
+      "finding": "Active posting for Backend API Developer at VY SYSTEMS PRIVATE LIMITED",
+      "employer": "VY SYSTEMS PRIVATE LIMITED",
+      "location": "Bangalore, Karnataka",
+      "source_url": "https://www.adzuna.in/details/5982634614?utm_medium=api&utm_source=117094a1",
+      "evidence_id": "EV-002",
+      "limitations": "Reflects advertised online postings only.",
+      "sample_size": 40,
+      "confidence_level": "high",
+      "source_job_title": "Backend API Developer",
+      "supporting_values": {
+        "salary": "INR 1000000.0 - 2700000.0 (annual)",
+        "seniority": "lead",
+        "work_mode": "unspecified"
+      }
+    },
+    {
+      "method": "Direct job posting retrieval (adzuna)",
+      "finding": "Active posting for Senior Python Developer \u2013 Backend, AI/ML & RAG at Oracle",
+      "employer": "Oracle",
+      "location": "Bangalore, Karnataka",
+      "source_url": "https://www.adzuna.in/details/5988266558?utm_medium=api&utm_source=117094a1",
+      "evidence_id": "EV-003",
+      "limitations": "Reflects advertised online postings only.",
+      "sample_size": 40,
+      "confidence_level": "high",
+      "source_job_title": "Senior Python Developer \u2013 Backend, AI/ML & RAG",
+      "supporting_values": {
+        "salary": null,
+        "seniority": "senior",
+        "work_mode": "unspecified"
+      }
+    },
+    {
+      "method": "Direct job posting retrieval (adzuna)",
+      "finding": "Active posting for Senior Python Developer - Backend, AI/ML & RAG at Oracle",
+      "employer": "Oracle",
+      "location": "Bangalore, Karnataka",
+      "source_url": "https://www.adzuna.in/details/5989224314?utm_medium=api&utm_source=117094a1",
+      "evidence_id": "EV-004",
+      "limitations": "Reflects advertised online postings only.",
+      "sample_size": 40,
+      "confidence_level": "high",
+      "source_job_title": "Senior Python Developer - Backend, AI/ML & RAG",
+      "supporting_values": {
+        "salary": null,
+        "seniority": "senior",
+        "work_mode": "unspecified"
+      }
+    },
+    {
+      "method": "Direct job posting retrieval (adzuna)",
+      "finding": "Active posting for Backend Developer III (Python / Go) at HyrHub",
+      "employer": "HyrHub",
+      "location": "Bangalore, Karnataka",
+      "source_url": "https://www.adzuna.in/details/5994571600?utm_medium=api&utm_source=117094a1",
+      "evidence_id": "EV-005",
+      "limitations": "Reflects advertised online postings only.",
+      "sample_size": 40,
+      "confidence_level": "high",
+      "source_job_title": "Backend Developer III (Python / Go)",
+      "supporting_values": {
+        "salary": "INR 1200000.0 - 1800000.0 (annual)",
+        "seniority": "lead",
+        "work_mode": "unspecified"
+      }
+    },
+    {
+      "method": "Direct job posting retrieval (adzuna)",
+      "finding": "Active posting for Full Stack Developer(React, Python & AWS) at Miratech",
+      "employer": "Miratech",
+      "location": "Bangalore, Karnataka",
+      "source_url": "https://www.adzuna.in/details/5983733904?utm_medium=api&utm_source=117094a1",
+      "evidence_id": "EV-006",
+      "limitations": "Reflects advertised online postings only.",
+      "sample_size": 40,
+      "confidence_level": "high",
+      "source_job_title": "Full Stack Developer(React, Python & AWS)",
+      "supporting_values": {
+        "salary": null,
+        "seniority": "unspecified",
+        "work_mode": "unspecified"
+      }
+    },
+    {
+      "method": "Direct job posting retrieval (adzuna)",
+      "finding": "Active posting for Senior Software Engineer at Sandvine",
+      "employer": "Sandvine",
+      "location": "Kenchanahalli, Bangalore",
+      "source_url": "https://www.adzuna.in/details/5970531988?utm_medium=api&utm_source=117094a1",
+      "evidence_id": "EV-007",
+      "limitations": "Reflects advertised online postings only.",
+      "sample_size": 40,
+      "confidence_level": "high",
+      "source_job_title": "Senior Software Engineer",
+      "supporting_values": {
+        "salary": null,
+        "seniority": "senior",
+        "work_mode": "unspecified"
+      }
+    },
+    {
+      "method": "Direct job posting retrieval (adzuna)",
+      "finding": "Active posting for Software Engineer (Python, Mongo DB, Fast API and React.js) at Cyncly",
+      "employer": "Cyncly",
+      "location": "Bangalore, Karnataka",
+      "source_url": "https://www.adzuna.in/details/5964772578?utm_medium=api&utm_source=117094a1",
+      "evidence_id": "EV-008",
+      "limitations": "Reflects advertised online postings only.",
+      "sample_size": 40,
+      "confidence_level": "high",
+      "source_job_title": "Software Engineer (Python, Mongo DB, Fast API and React.js)",
+      "supporting_values": {
+        "salary": null,
+        "seniority": "unspecified",
+        "work_mode": "hybrid"
+      }
+    },
+    {
+      "method": "Direct job posting retrieval (adzuna)",
+      "finding": "Active posting for Senior Consultant / Engineering Manager (CXAS, Python, AI Agent Building) at Arminus",
+      "employer": "Arminus",
+      "location": "Richmond Town, Bangalore",
+      "source_url": "https://www.adzuna.in/details/5989905645?utm_medium=api&utm_source=117094a1",
+      "evidence_id": "EV-009",
+      "limitations": "Reflects advertised online postings only.",
+      "sample_size": 40,
+      "confidence_level": "high",
+      "source_job_title": "Senior Consultant / Engineering Manager (CXAS, Python, AI Agent Building)",
+      "supporting_values": {
+        "salary": "INR 1000000.0 - 1500000.0 (annual)",
+        "seniority": "lead",
+        "work_mode": "unspecified"
+      }
+    },
+    {
+      "method": "Direct job posting retrieval (adzuna)",
+      "finding": "Active posting for Full Stack Engineer at Trupeer AI",
+      "employer": "Trupeer AI",
+      "location": "Bangalore, Karnataka",
+      "source_url": "https://www.adzuna.in/details/5986069924?utm_medium=api&utm_source=117094a1",
+      "evidence_id": "EV-010",
+      "limitations": "Reflects advertised online postings only.",
+      "sample_size": 40,
+      "confidence_level": "high",
+      "source_job_title": "Full Stack Engineer",
+      "supporting_values": {
+        "salary": null,
+        "seniority": "unspecified",
+        "work_mode": "unspecified"
+      }
+    }
+  ],
+  "location_comparison": null,
+  "market_observations": [
+    "Python is the most demanded technical capability, present in 50.0% of postings, followed by REST APIs at 12.5% and cloud platforms like AWS and Azure at 5.0% each.",
+    "Clean annual compensation ranges from INR 250,000 to INR 1,850,000, with the interquartile range concentrated between INR 600,000 (P25) and INR 1,500,000 (P75).",
+    "Prominent employers including Oracle, Cisco, and Weekday AI demonstrate active recruitment for hybrid roles incorporating Python with RAG, AI/ML, and LLM implementations."
+  ],
+  "llm_provider_metadata": {
+    "latency_ms": 85931,
+    "model_used": "gemini-flash-latest",
+    "retry_count": 0,
+    "attempt_count": 1,
+    "provider_used": "gemini",
+    "used_fallback": false,
+    "fallback_reason": null
+  },
+  "original_research_question": "Research developer hiring in India.",
+  "confidence_and_sample_sizes": {
+    "confidence": "high",
+    "total_postings": 40,
+    "salary_disclosed": 6
+  },
+  "limitations_and_missing_data": [
+    "Analysis reflects publicly advertised postings only and may exclude confidential executive searches.",
+    "Salaries represent advertised posting ranges rather than guaranteed total compensation."
+  ],
+  "research_scope_and_assumptions": {
+    "currency": "INR",
+    "location": "Bengaluru, India",
+    "seniority": "mid",
+    "work_mode": "unspecified",
+    "date_range": "30d",
+    "assumptions": [
+      "Adzuna free-tier optimization: fetches up to 50 postings per page.",
+      "Salaries represent advertised ranges, not guaranteed offers."
+    ],
+    "target_role": "Python Backend Developer",
+    "search_breadth": "standard",
+    "skill_keywords": [],
+    "employment_type": "full_time",
+    "planned_results": 50,
+    "search_keywords": [
+      "Python Backend Developer"
+    ],
+    "comparison_location": null,
+    "alternative_job_titles": [
+      "Python Backend Developer"
+    ]
+  },
+  "salary_disclosure_rate_percent": 15.0,
+  "data_source_and_collection_date": {
+    "provider": "adzuna",
+    "collected_at": "2026-12-13T10:04:45.234109+00:00"
+  },
+  "seniority_and_work_mode_breakdowns": {
+    "seniority": {
+      "mid": 1,
+      "lead": 10,
+      "junior": 3,
+      "senior": 9,
+      "staff+": 2,
+      "unspecified": 15
+    },
+    "work_mode": {
+      "hybrid": 7,
+      "onsite": 1,
+      "unspecified": 32
+    }
+  },
+  "compensation_and_salary_methodology": {
+    "methodology": "Salary statistics are computed from advertised posting midpoints grouped strictly by currency and pay period (no cross-currency mixing). Postings without salary data are excluded. When sample size >= 4, extreme IQR outliers (< Q1 - 1.5*IQR or > Q3 + 1.5*IQR) are flagged and excluded from median/percentile calculations. Advertised ranges are not guaranteed offers.",
+    "total_postings": 40,
+    "currency_groups": [
+      {
+        "max": 1850000.0,
+        "min": 250000.0,
+        "p25": 600000.0,
+        "p75": 1500000.0,
+        "median": 1250000.0,
+        "currency": "INR",
+        "pay_period": "annual",
+        "sample_size": 6,
+        "outlier_count": 1,
+        "outlier_values": [
+          3500000.0
+        ],
+        "clean_sample_size": 5
+      }
+    ],
+    "disclosed_count": 6,
+    "disclosure_rate_percent": 15.0
+  }
+}

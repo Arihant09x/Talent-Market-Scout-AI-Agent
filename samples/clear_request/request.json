@@ -1,0 +1,8 @@
+{
+  "original_request": "Research the market for mid-level Python backend developers in Bengaluru, India, for the latest available 90-day period. Include advertised salary ranges in INR, in-demand skills and leading employers.",
+  "role": "Python Backend Developer",
+  "location": "Bengaluru, India",
+  "seniority": "mid",
+  "currency": "INR",
+  "date_range": "90d"
+}

@@ -1,0 +1,13 @@
+{
+  "description": "Example of an ambiguous talent market research request missing key parameters.",
+  "request": {
+    "original_request": "Find data engineers and tell me the salary."
+  },
+  "missing_dimensions": [
+    "location",
+    "seniority",
+    "currency",
+    "date_range"
+  ],
+  "expected_phase2_behavior": "Pause at the clarification node and ask the user for target location, seniority level, and preferred salary currency."
+}

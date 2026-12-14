@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /login
+Disallow: /dashboard
+Disallow: /research
+Disallow: /history
+Disallow: /compare
+Disallow: /preferences
+
+Sitemap: /sitemap.xml
